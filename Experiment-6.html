@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body style="background-color:#1B1B2F; color:white; font-family:'Trebuchet MS', sans-serif;">
+
+    <h1 align="center"
+        style="font-family:'Trebuchet MS','Times New Roman',serif;
+        font-weight:900; font-style:italic; color:#C8B6FF;">
+        Student Registration Form
+    </h1>
+
+    <p align="center">Student Information and Admission Portal</p>
+    <hr>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <fieldset style="border:1px solid #C8B6FF; padding:15px;">
+            <legend style="color:#C8B6FF;"><h3>Administration Use</h3></legend>
+
+            <label for="admission">Admission Number:</label>
+            <input type="text" id="admission" name="admission"
+                   placeholder="Enter admission number"
+                   pattern="[A-Za-z0-9-]{3,15}"
+                   minlength="3" maxlength="15"
+                   title="Enter 3 to 15 letters, numbers or hyphens"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="admission_date">Admission Date:</label>
+            <input type="date" id="admission_date" name="admission_date"
+                   min="2020-01-01" max="2035-12-31"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+        </fieldset>
+
+        <br>
+
+        <fieldset style="border:1px solid #C8B6FF; padding:15px;">
+            <legend style="color:#C8B6FF;"><h3>Personal Information</h3></legend>
+
+            <label for="student_name">Student Name:</label>
+            <input type="text" id="student_name" name="student_name"
+                   placeholder="Enter your name"
+                   required minlength="2" maxlength="50"
+                   pattern="[A-Za-z ]+"
+                   title="Enter letters and spaces only"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required
+                    style="background-color:#F4F0FF; color:#1B1B2F;">
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+            </select>
+
+            <br><br>
+
+            <label for="blood_group">Blood Group:</label>
+            <select id="blood_group" name="blood_group"
+                    style="background-color:#F4F0FF; color:#1B1B2F;">
+                <option value="">Select Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>O+</option>
+                <option>O-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+            </select>
+
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"
+                   required min="1950-01-01" max="2020-12-31"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="example@email.com"
+                   required maxlength="100"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter 10-digit phone number"
+                   required pattern="[0-9]{10}"
+                   minlength="10" maxlength="10"
+                   title="Enter exactly 10 digits"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="whatsapp">WhatsApp Number:</label>
+            <input type="tel" id="whatsapp" name="whatsapp"
+                   placeholder="Enter 10-digit number"
+                   pattern="[0-9]{10}"
+                   minlength="10" maxlength="10"
+                   title="Enter exactly 10 digits"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="photo">Upload Student Photo:</label>
+            <input type="file" id="photo" name="photo"
+                   accept="image/*" required
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+        </fieldset>
+
+        <br>
+
+        <fieldset style="border:1px solid #C8B6FF; padding:15px;">
+            <legend style="color:#C8B6FF;"><h3>Guardian Information</h3></legend>
+
+            <label for="father">Father's Name:</label>
+            <input type="text" id="father" name="father"
+                   placeholder="Enter father's name"
+                   required minlength="2" maxlength="50"
+                   pattern="[A-Za-z ]+"
+                   title="Enter letters and spaces only"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="mother">Mother's Name:</label>
+            <input type="text" id="mother" name="mother"
+                   placeholder="Enter mother's name"
+                   required minlength="2" maxlength="50"
+                   pattern="[A-Za-z ]+"
+                   title="Enter letters and spaces only"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="father_job">Father's Occupation:</label>
+            <input type="text" id="father_job" name="father_job"
+                   placeholder="Occupation" maxlength="50"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="mother_job">Mother's Occupation:</label>
+            <input type="text" id="mother_job" name="mother_job"
+                   placeholder="Occupation" maxlength="50"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="father_aadhar">Father's Aadhaar Number:</label>
+            <input type="password" id="father_aadhar" name="father_aadhar"
+                   inputmode="numeric" pattern="[0-9]{12}"
+                   minlength="12" maxlength="12"
+                   title="Enter exactly 12 digits"
+                   placeholder="Enter 12-digit number"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="mother_aadhar">Mother's Aadhaar Number:</label>
+            <input type="password" id="mother_aadhar" name="mother_aadhar"
+                   inputmode="numeric" pattern="[0-9]{12}"
+                   minlength="12" maxlength="12"
+                   title="Enter exactly 12 digits"
+                   placeholder="Enter 12-digit number"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="aadhar_copy">Upload Aadhaar Copy:</label>
+            <input type="file" id="aadhar_copy" name="aadhar_copy"
+                   accept="image/*,.pdf"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="present_address">Present Address:</label>
+            <br>
+            <textarea id="present_address" name="present_address"
+                      rows="3" cols="40"
+                      placeholder="Enter your complete present address"
+                      required minlength="10" maxlength="200"
+                      style="background-color:#F4F0FF; color:#1B1B2F;"></textarea>
+
+            <br><br>
+
+            <label for="permanent_address">Permanent Address:</label>
+            <br>
+            <textarea id="permanent_address" name="permanent_address"
+                      rows="3" cols="40"
+                      placeholder="Enter your complete permanent address"
+                      required minlength="10" maxlength="200"
+                      style="background-color:#F4F0FF; color:#1B1B2F;"></textarea>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="border:1px solid #C8B6FF; padding:15px;">
+            <legend style="color:#C8B6FF;"><h3>School Information</h3></legend>
+
+            <label for="last_class">Last Class Attended:</label>
+            <input type="text" id="last_class" name="last_class"
+                   placeholder="Enter last class"
+                   required maxlength="30"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="admit_class">Admit Class:</label>
+            <select id="admit_class" name="admit_class" required
+                    style="background-color:#F4F0FF; color:#1B1B2F;">
+                <option value="">Select Class</option>
+                <option>Class 9</option>
+                <option>Class 10</option>
+                <option>Class 11</option>
+                <option>Class 12</option>
+                <option>College</option>
+            </select>
+
+            <br><br>
+
+            <label for="section">Section:</label>
+            <input type="text" id="section" name="section"
+                   placeholder="Enter class section"
+                   pattern="[A-Za-z]{1,5}" maxlength="5"
+                   title="Enter up to 5 letters"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="roll_number">Roll Number:</label>
+            <input type="number" id="roll_number" name="roll_number"
+                   placeholder="Enter roll number"
+                   min="1" max="500" required
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="subjects">Major Subjects:</label>
+            <select id="subjects" name="subjects" required
+                    style="background-color:#F4F0FF; color:#1B1B2F;">
+                <option value="">Select Subjects</option>
+                <option>Science</option>
+                <option>Commerce</option>
+                <option>Arts</option>
+                <option>Computer Science</option>
+            </select>
+
+            <br><br>
+
+            <label for="school_date">Date:</label>
+            <input type="date" id="school_date" name="school_date"
+                   max="2035-12-31"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="certificate">Upload Previous School Certificate:</label>
+            <input type="file" id="certificate" name="certificate"
+                   accept="image/*,.pdf"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+        </fieldset>
+
+        <br>
+
+        <fieldset style="border:1px solid #C8B6FF; padding:15px;">
+            <legend style="color:#C8B6FF;"><h3>Account Information</h3></legend>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   required minlength="8" maxlength="20"
+                   pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,20}"
+                   title="Use 8-20 characters with at least one uppercase letter, one lowercase letter and one number"
+                   placeholder="Enter your password"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" id="confirm_password"
+                   name="confirm_password"
+                   required minlength="8" maxlength="20"
+                   placeholder="Re-enter your password"
+                   style="background-color:#F4F0FF; color:#1B1B2F;">
+
+            <br><br>
+
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">
+                I confirm that the information provided is correct.
+            </label>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <button type="reset"
+                    style="background-color:#C8B6FF; color:#1B1B2F; padding:8px 16px;">
+                Reset
+            </button>
+
+
+            <button type="button"
+                    style="background-color:#C8B6FF; color:#1B1B2F; padding:8px 16px;">
+                Save a Draft
+            </button>
+
+            <button type="submit"
+                    style="background-color:#C8B6FF; color:#1B1B2F; padding:8px 16px;">
+                Register
+            </button>
+        </center>
+
+    </form>
+
+    <hr>
+
+    <footer>
+        <center>
+            <h3 style="color:#C8B6FF;">Student Registration Portal</h3>
+            <p>Thank you for completing the registration form.</p>
+            <p><a href="#top" style="color:#C8B6FF;">Back to Top</a></p>
+            <p>Copyright &copy; 2026 | All Rights Reserved</p>
+        </center>
+    </footer>
+
+</body>
+</html>
