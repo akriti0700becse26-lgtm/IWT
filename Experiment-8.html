@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+</head>
+<body style="font-family: Arial; background-color: #eef3f8; color: #263445; margin:
+0;">
+<header id="home" style="background-color: #17324d; color: white; padding: 25px;">
+<h1>🎓 Student Dashboard</h1>
+<h3>Chitkara University</h3>
+<p>Your academic journey, all in one place.</p>
+</header>
+<nav style="background-color: #245b70; padding: 15px;">
+<a href="#home" style="color: white; margin: 12px;">Home</a> |
+<a href="#profile" style="color: white; margin: 12px;">My Profile</a> |
+<a href="#academics" style="color: white; margin: 12px;">Academics</a> |
+<a href="#timetable" style="color: white; margin: 12px;">Timetable</a> |
+<a href="#notices" style="color: white; margin: 12px;">Notices</a> |
+<a href="#feedback" style="color: white; margin: 12px;">Feedback</a>
+</nav>
+<main style="padding: 20px;">
+<section id="welcome" style="background-color: white; padding: 20px;
+margin-bottom: 20px;">
+<h2 style="color: #17324d;">Welcome Back, Aakriti!</h2>
+<p>
+Welcome to your student dashboard. Here you can
+access your academic details, class schedule,
+important announcements and other university information.
+</p>
+<button type="button" style="background-color: #245b70; color: white;
+padding: 10px;">
+Explore Dashboard
+</button>
+</section>
+<hr>
+<section id="profile" style="background-color: white; padding: 20px;
+margin-bottom: 20px;">
+<h2 style="color: #17324d;">👤 Student Profile</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+<tr>
+<th>Student Details</th>
+<th>Information</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Aakriti Dhawan</td>
+</tr>
+<tr>
+<td>University</td>
+<td>Chitkara University</td>
+</tr>
+<tr>
+<td>Course</td>
+<td>BE Computer Science and Engineering</td>
+</tr>
+<tr>
+<td>Semester</td>
+<td>First Semester</td>
+</tr>
+<tr>
+<td>Academic Year</td>
+<td>2026-27</td>
+</tr>
+</table>
+<br>
+<button type="button">Edit Profile</button>
+</section>
+<hr>
+<section id="academics" style="background-color: white; padding: 20px;
+margin-bottom: 20px;">
+<h2 style="color: #17324d;">📚 Academic Overview</h2>
+<p>Subjects currently included in the academic curriculum:</p>
+<ul>
+<li>Introduction to Web Technologies</li>
+<li>Programming in C</li>
+<li>Software Problem Solving</li>
+<li>Mathematics</li>
+<li>Computer Fundamentals</li>
+</ul>
+<h3>Academic Activities</h3>
+<ol>
+<li>Attend regular lectures.</li>
+<li>Complete practical assignments.</li>
+<li>Prepare for CAT examinations.</li>
+<li>Participate in academic activities.</li>
+</ol>
+<button type="button">View Academic Details</button>
+</section>
+<hr>
+<section id="timetable" style="background-color: white; padding: 20px;
+margin-bottom: 20px;">
+<h2 style="color: #17324d;">🗓 Weekly Timetable</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+<tr>
+<th>Day</th>
+<th>Subject</th>
+<th>Activity</th>
+</tr>
+<tr>
+<td>Monday</td>
+<td>Web Technologies</td>
+<td>Lecture</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>Programming in C</td>
+<td>Practical</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td>Mathematics</td>
+<td>Lecture</td>
+</tr>
+<tr>
+<td>Thursday</td>
+<td>Software Problem Solving</td>
+<td>Practical</td>
+</tr>
+<tr>
+<td>Friday</td>
+<td>Computer Fundamentals</td>
+<td>Lecture</td>
+</tr>
+</table>
+</section>
+<hr>
+<section id="notices" style="background-color: white; padding: 20px;
+margin-bottom: 20px;">
+<h2 style="color: #17324d;">📢 Latest Notices</h2>
+<ul>
+<li><b>Academic:</b> Check the latest academic updates.</li>
+<li><b>Examination:</b> Prepare for upcoming CAT examinations.</li>
+<li><b>Assignments:</b> Submit practical files before the deadline.</li>
+<li><b>Events:</b> Participate in upcoming university events.</li>
+<li><b>Library:</b> Make use of available learning resources.</li>
+</ul>
+<button type="button">View All Notices</button>
+</section>
+<hr>
+<section id="feedback" style="background-color: white; padding: 20px;
+margin-bottom: 20px;">
+<h2 style="color: #17324d;">💬 Student Feedback</h2>
+<p>We value your suggestions. Share your experience below.</p>
+<form action="#" method="post">
+<p>
+<label for="name">Student Name:</label><br>
+<input type="text" id="name" name="name"
+placeholder="Enter your name">
+</p>
+<p>
+<label for="email">Email Address:</label><br>
+<input type="email" id="email" name="email"
+placeholder="Enter your email">
+</p>
+<p>
+<label for="subject">Feedback Category:</label><br>
+<select id="subject" name="subject">
+<option>Academic</option>
+<option>Website Experience</option>
+<option>Facilities</option>
+<option>Other</option>
+</select>
+</p>
+<p>
+<label for="message">Your Suggestions:</label><br>
+<textarea id="message" name="message"
+rows="5" cols="40"
+placeholder="Write your suggestions here"></textarea>
+</p>
+<button type="submit">Submit Feedback</button>
+<button type="reset">Clear</button>
+</form>
+<p style="color: green;">
+Thank you! Your feedback is valuable to us.
+</p>
+</section>
+</main>
+<footer style="background-color: #17324d; color: white; text-align: center;
+padding: 20px;">
+<h3>Chitkara University</h3>
+<p>Empowering Students Through Education and Innovation.</p>
+<p>& 2026 Student Dashboard. All Rights Reserved.</p>
+<a href="#home" style="color: white;">Back to Top</a>
+</footer>
+</body>
+</html>
