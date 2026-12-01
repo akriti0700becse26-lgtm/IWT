@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <center>
+            <h1>STUDENT REGISTRATION FORM</h1>
+            <h3>Student Information and Admission Portal</h3>
+            <p>Please complete the form with the correct information.</p>
+        </center>
+    </header>
+
+    <hr>
+
+    <nav>
+        <center>
+            <a href="#administration">Administration</a> |
+            <a href="#personal">Personal Details</a> |
+            <a href="#guardian">Guardian Details</a> |
+            <a href="#school">School Details</a> |
+            <a href="#account">Account</a>
+        </center>
+    </nav>
+
+    <hr>
+
+    <main>
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <fieldset id="administration">
+                <legend><h3>01. Administration Use</h3></legend>
+
+                <table cellpadding="8" width="100%">
+                    <tr>
+                        <td width="25%">
+                            <label for="admission">Admission Number:</label>
+                        </td>
+                        <td width="25%">
+                            <input type="text" id="admission"
+                                   name="admission"
+                                   placeholder="Enter admission number">
+                        </td>
+                        <td width="25%">
+                            <label for="admission_date">Admission Date:</label>
+                        </td>
+                        <td width="25%">
+                            <input type="date" id="admission_date"
+                                   name="admission_date">
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset id="personal">
+                <legend><h3>02. Personal Information</h3></legend>
+
+                <table cellpadding="8" width="100%">
+                    <tr>
+                        <td width="25%">
+                            <label for="student_name">Student Name:</label>
+                        </td>
+                        <td width="25%">
+                            <input type="text" id="student_name"
+                                   name="student_name"
+                                   placeholder="Enter your name" required>
+                        </td>
+                        <td width="25%">
+                            <label for="gender">Gender:</label>
+                        </td>
+                        <td width="25%">
+                            <select id="gender" name="gender">
+                                <option value="">Select Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="blood_group">Blood Group:</label></td>
+                        <td>
+                            <select id="blood_group" name="blood_group">
+                                <option value="">Select Blood Group</option>
+                                <option>A+</option>
+                                <option>A-</option>
+                                <option>B+</option>
+                                <option>B-</option>
+                                <option>O+</option>
+                                <option>O-</option>
+                                <option>AB+</option>
+                                <option>AB-</option>
+                            </select>
+                        </td>
+                        <td><label for="dob">Date of Birth:</label></td>
+                        <td><input type="date" id="dob" name="dob"></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="phone">Phone Number:</label></td>
+                        <td>
+                            <input type="tel" id="phone" name="phone"
+                                   placeholder="Enter phone number">
+                        </td>
+                        <td><label for="whatsapp">WhatsApp Number:</label></td>
+                        <td>
+                            <input type="tel" id="whatsapp" name="whatsapp"
+                                   placeholder="Enter WhatsApp number">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="photo">Student Photograph:</label></td>
+                        <td colspan="3">
+                            <input type="file" id="photo" name="photo"
+                                   accept="image/*">
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset id="guardian">
+                <legend><h3>03. Guardian Information</h3></legend>
+
+                <table cellpadding="8" width="100%">
+                    <tr>
+                        <td width="25%">
+                            <label for="father">Father's Name:</label>
+                        </td>
+                        <td width="25%">
+                            <input type="text" id="father" name="father"
+                                   placeholder="Enter father's name">
+                        </td>
+                        <td width="25%">
+                            <label for="mother">Mother's Name:</label>
+                        </td>
+                        <td width="25%">
+                            <input type="text" id="mother" name="mother"
+                                   placeholder="Enter mother's name">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="father_job">Father's Occupation:</label></td>
+                        <td>
+                            <input type="text" id="father_job" name="father_job"
+                                   placeholder="Enter occupation">
+                        </td>
+                        <td><label for="mother_job">Mother's Occupation:</label></td>
+                        <td>
+                            <input type="text" id="mother_job" name="mother_job"
+                                   placeholder="Enter occupation">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="father_aadhar">Father's Aadhaar Number:</label></td>
+                        <td>
+                            <input type="text" id="father_aadhar"
+                                   name="father_aadhar"
+                                   placeholder="Enter Aadhaar number">
+                        </td>
+                        <td><label for="mother_aadhar">Mother's Aadhaar Number:</label></td>
+                        <td>
+                            <input type="text" id="mother_aadhar"
+                                   name="mother_aadhar"
+                                   placeholder="Enter Aadhaar number">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="aadhar_copy">Upload Aadhaar Copy:</label></td>
+                        <td colspan="3">
+                            <input type="file" id="aadhar_copy"
+                                   name="aadhar_copy"
+                                   accept="image/*,.pdf">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="present_address">Present Address:</label></td>
+                        <td colspan="3">
+                            <textarea id="present_address"
+                                      name="present_address"
+                                      rows="3" cols="40"
+                                      placeholder="Enter complete present address"></textarea>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="permanent_address">Permanent Address:</label></td>
+                        <td colspan="3">
+                            <textarea id="permanent_address"
+                                      name="permanent_address"
+                                      rows="3" cols="40"
+                                      placeholder="Enter complete permanent address"></textarea>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset id="school">
+                <legend><h3>04. School Information</h3></legend>
+
+                <table cellpadding="8" width="100%">
+                    <tr>
+                        <td width="25%">
+                            <label for="last_class">Last Class Attended:</label>
+                        </td>
+                        <td width="25%">
+                            <input type="text" id="last_class"
+                                   name="last_class"
+                                   placeholder="Enter last class">
+                        </td>
+                        <td width="25%">
+                            <label for="admit_class">Admit Class:</label>
+                        </td>
+                        <td width="25%">
+                            <select id="admit_class" name="admit_class">
+                                <option value="">Select Class</option>
+                                <option>Class 9</option>
+                                <option>Class 10</option>
+                                <option>Class 11</option>
+                                <option>Class 12</option>
+                                <option>College</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="section">Section:</label></td>
+                        <td>
+                            <input type="text" id="section" name="section"
+                                   placeholder="Enter section">
+                        </td>
+                        <td><label for="roll_number">Roll Number:</label></td>
+                        <td>
+                            <input type="text" id="roll_number"
+                                   name="roll_number"
+                                   placeholder="Enter roll number">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="subjects">Major Subjects:</label></td>
+                        <td>
+                            <select id="subjects" name="subjects">
+                                <option value="">Select Subjects</option>
+                                <option>Science</option>
+                                <option>Commerce</option>
+                                <option>Arts</option>
+                                <option>Computer Science</option>
+                            </select>
+                        </td>
+                        <td><label for="school_date">Date:</label></td>
+                        <td>
+                            <input type="date" id="school_date"
+                                   name="school_date">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="certificate">Previous School Certificate:</label></td>
+                        <td colspan="3">
+                            <input type="file" id="certificate"
+                                   name="certificate"
+                                   accept="image/*,.pdf">
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset id="account">
+                <legend><h3>05. Account Information</h3></legend>
+
+                <table cellpadding="8" width="100%">
+                    <tr>
+                        <td width="25%">
+                            <label for="password">Password:</label>
+                        </td>
+                        <td>
+                            <input type="password" id="password"
+                                   name="password"
+                                   placeholder="Enter password" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="confirm_password">Confirm Password:</label>
+                        </td>
+                        <td>
+                            <input type="password" id="confirm_password"
+                                   name="confirm_password"
+                                   placeholder="Re-enter password" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <input type="checkbox" id="agree"
+                                   name="agree" required>
+                            <label for="agree">
+                                I confirm that the information provided is correct.
+                            </label>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <center>
+                <button type="reset">Reset Form</button>
+                <button type="button">Save a Draft</button>
+                <button type="submit">Register</button>
+            </center>
+
+        </form>
+    </main>
+
+    <br>
+    <hr>
+
+    <footer>
+        <center>
+            <h3>Student Registration Portal</h3>
+            <p>Thank you for completing the registration form.</p>
+            <p><a href="#top">Back to Top</a></p>
+            <p>Copyright &copy; 2026 | All Rights Reserved</p>
+        </center>
+    </footer>
+
+</body>
+</html>
