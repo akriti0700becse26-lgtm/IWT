@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accessible Student Dashboard</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f8;
+            color: #263445;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        textarea{
+            outline: 3px solid #e69b35;
+            outline-offset: 3px;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <a href="#maincontent">Skip to Main Content</a>
+
+    <header id="home" style="background-color: #17324d; color: white; padding: 25px;">
+
+        <h1>🎓 Student Dashboard</h1>
+
+        <h3>Chitkara University</h3>
+
+        <p>Your academic journey, all in one place.</p>
+
+    </header>
+
+    <nav aria-label="Main Navigation"
+         style="background-color: #245b70; padding: 15px;">
+
+        <a href="#home" style="color: white; margin: 12px;">Home</a> |
+
+        <a href="#profile" style="color: white; margin: 12px;">My Profile</a> |
+
+        <a href="#academics" style="color: white; margin: 12px;">Academics</a> |
+
+        <a href="#timetable" style="color: white; margin: 12px;">Timetable</a> |
+
+        <a href="#notices" style="color: white; margin: 12px;">Notices</a> |
+
+        <a href="#feedback" style="color: white; margin: 12px;">Feedback</a>
+
+    </nav>
+
+    <main id="maincontent" style="padding: 20px;">
+
+        <section id="welcome"
+                 style="background-color: white; padding: 20px; margin-bottom: 20px;">
+
+            <h2 style="color: #17324d;">Welcome Back, Aakriti!</h2>
+
+            <figure>
+
+                <img src="banner.jpg"
+                     alt="Chitkara University campus building"
+                     width="300"
+                     height="150">
+
+                <figcaption>Chitkara University Campus</figcaption>
+
+            </figure>
+
+            <p>
+                Welcome to your student dashboard. Here you can
+                access your academic details, class schedule,
+                important announcements and other university information.
+            </p>
+
+            <a href="#academics"
+               style="background-color: #245b70;
+                      color: white;
+                      padding: 10px;
+                      text-decoration: none;
+                      display: inline-block;">
+
+                Explore Dashboard
+
+            </a>
+
+        </section>
+
+        <hr>
+
+        <section id="profile"
+                 style="background-color: white; padding: 20px; margin-bottom: 20px;">
+
+            <h2 style="color: #17324d;">Student Profile</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+
+                <caption>Student Personal and Academic Information</caption>
+
+                <tr>
+                    <th scope="col">Student Details</th>
+                    <th scope="col">Information</th>
+                </tr>
+
+                <tr>
+                    <th scope="row">Name</th>
+                    <td>Aakriti Dhawan</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">University</th>
+                    <td>Chitkara University</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Course</th>
+                    <td>BE Computer Science and Engineering</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Semester</th>
+                    <td>First Semester</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Academic Year</th>
+                    <td>2026-27</td>
+                </tr>
+
+            </table>
+
+            <br>
+
+            <button type="button">Edit Profile</button>
+
+        </section>
+
+        <hr>
+
+        <section id="academics"
+                 style="background-color: white; padding: 20px; margin-bottom: 20px;">
+
+            <h2 style="color: #17324d;">Academic Overview</h2>
+
+            <p>Subjects currently included in the academic curriculum:</p>
+
+            <ul>
+                <li>Introduction to Web Technologies</li>
+                <li>Programming in C</li>
+                <li>Software Problem Solving</li>
+                <li>Mathematics</li>
+                <li>Computer Fundamentals</li>
+            </ul>
+
+            <h3>Academic Activities</h3>
+
+            <ol>
+                <li>Attend regular lectures.</li>
+                <li>Complete practical assignments.</li>
+                <li>Prepare for CAT examinations.</li>
+                <li>Participate in academic activities.</li>
+            </ol>
+
+            <button type="button">View Academic Details</button>
+
+        </section>
+
+        <hr>
+
+        <section id="timetable"
+                 style="background-color: white; padding: 20px; margin-bottom: 20px;">
+
+            <h2 style="color: #17324d;">Weekly Timetable</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+
+                <caption>Weekly Academic Schedule</caption>
+
+                <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Subject</th>
+                    <th scope="col">Activity</th>
+                </tr>
+
+                <tr>
+                    <th scope="row">Monday</th>
+                    <td>Web Technologies</td>
+                    <td>Lecture</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Tuesday</th>
+                    <td>Programming in C</td>
+                    <td>Practical</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Wednesday</th>
+                    <td>Mathematics</td>
+                    <td>Lecture</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Thursday</th>
+                    <td>Software Problem Solving</td>
+                    <td>Practical</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Friday</th>
+                    <td>Computer Fundamentals</td>
+                    <td>Lecture</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <section id="notices"
+                 style="background-color: white; padding: 20px; margin-bottom: 20px;">
+
+            <h2 style="color: #17324d;">Latest Notices</h2>
+
+            <article>
+
+                <h3>Academic Updates</h3>
+
+                <p>Check the latest academic updates regularly.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Examination Updates</h3>
+
+                <p>Prepare for upcoming CAT examinations.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Assignment Updates</h3>
+
+                <p>Submit practical files before the deadline.</p>
+
+            </article>
+
+            <article>
+
+                <h3>University Events</h3>
+
+                <p>Participate in upcoming university events.</p>
+
+            </article>
+
+            <button type="button">View All Notices</button>
+
+        </section>
+
+        <hr>
+
+        <section id="feedback"
+                 style="background-color: white; padding: 20px; margin-bottom: 20px;">
+
+            <h2 style="color: #17324d;">Student Feedback</h2>
+
+            <p>We value your suggestions. Share your experience below.</p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <p>
+
+                        <label for="name">Student Name:</label><br>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your name"
+                               required>
+
+                    </p>
+
+                    <p>
+
+                        <label for="email">Email Address:</label><br>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Feedback Details</legend>
+
+                    <p>
+
+                        <label for="category">Feedback Category:</label><br>
+
+                        <select id="category" name="category" required>
+
+                            <option value="">Select Category</option>
+
+                            <option value="academic">Academic</option>
+
+                            <option value="website">Website Experience</option>
+
+                            <option value="facilities">Facilities</option>
+
+                            <option value="other">Other</option>
+
+                        </select>
+
+                    </p>
+
+                    <p>
+
+                        <label for="message">Your Suggestions:</label><br>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  cols="40"
+                                  placeholder="Write your suggestions here"
+                                  required></textarea>
+
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit Feedback</button>
+
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+            <p role="note">
+                Please fill in all required fields before submitting the form.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer style="background-color: #17324d; color: white; text-align: center; padding: 20px;">
+
+        <h3>Chitkara University</h3>
+
+        <p>Empowering Students Through Education and Innovation.</p>
+
+        <p>&copy; 2026 Student Dashboard. All Rights Reserved.</p>
+
+        <a href="#home" style="color: white;">Back to Top</a>
+
+    </footer>
+
+</body>
+</html>
